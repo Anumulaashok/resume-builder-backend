@@ -318,5 +318,10 @@ Background processes write to `/tmp/`:
 
 Cleaned up automatically by `make stop-dev` / `make stop-stage`.
 
+## Pick up here
+_Written 28 December 2026. Branch states are from that day._
 
-
+- **Where it stands:** the history-save crash fix and the 1mb JSON body limit (PR #31) are in `main`.
+- **Next:** check that the live Vercel deployment picked it up by saving a resume with a profile photo.
+- **Only on the Mac:** `.env.local` and `uploads/`.
+- **Related:** `resume-builder-frontend`.
