@@ -318,5 +318,10 @@ Background processes write to `/tmp/`:
 
 Cleaned up automatically by `make stop-dev` / `make stop-stage`.
 
+## Pick up here
+_Written 28 December 2026. Branch states are from that day._
 
-
+- **Where it stands:** `hotfix/history-recursion-body-limit` (1 commit) stops a crash when saving resume history and allows larger requests. It is not in `main`.
+- **Next:** check whether the live server already has this fix, then merge it.
+- **Only on the Mac:** `.env.local` and `uploads/`.
+- **Related:** `resume-builder-frontend`.
